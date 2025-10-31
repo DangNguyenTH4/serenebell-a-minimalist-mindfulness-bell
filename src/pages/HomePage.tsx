@@ -132,6 +132,19 @@ export function HomePage() {
                   </SelectContent>
                 </Select>
               </div>
+              <div className="space-y-2">
+                <label htmlFor="volume" className="text-sm font-medium text-muted-foreground flex items-center gap-2">
+                  <Volume2 className="w-4 h-4" /> Volume
+                </label>
+                <Slider
+                  id="volume"
+                  min={0}
+                  max={1}
+                  step={0.1}
+                  value={[volume]}
+                  onValueChange={(value) => useBellStore.getState().setVolume(value[0])}
+                />
+              </div>
             </div>
           </CardContent>
           <CardFooter className="flex justify-center gap-4 pt-6">
@@ -172,7 +185,7 @@ export function HomePage() {
               variant="outline"
               size="lg"
               className="transition-transform transform hover:scale-105 active:scale-95"
-              disabled={isRunning && remainingSeconds === totalSeconds}
+              disabled={!isRunning && remainingSeconds === totalSeconds}
             >
               <RotateCcw className="w-5 h-5" />
               <span className="sr-only">Reset</span>
