@@ -6,7 +6,6 @@ export const useAudioPlayer = (url: string, volume: number) => {
     try {
       const audio = new Audio(url);
       audio.preload = 'auto';
-      audio.volume = volume;
       audioRef.current = audio;
       const handleCanPlayThrough = () => {
         setIsReady(true);
