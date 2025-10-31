@@ -28,6 +28,7 @@ export function HomePage() {
   const isFinished = useBellStore((s) => s.isFinished);
   const setIsFinished = useBellStore((s) => s.setIsFinished);
   const volume = useBellStore((s) => s.volume);
+  const setVolume = useBellStore((s) => s.setVolume);
   const { play: playBellSound } = useAudioPlayer(selectedSound, volume);
   useEffect(() => {
     if (!isRunning) return;
@@ -35,7 +36,7 @@ export function HomePage() {
       tick();
     }, 1000);
     return () => clearInterval(timer);
-  }, [isRunning, tick]);
+  }, [isRunning]);
   useEffect(() => {
     if (isFinished) {
       playBellSound();
@@ -142,7 +143,7 @@ export function HomePage() {
                   max={1}
                   step={0.1}
                   value={[volume]}
-                  onValueChange={(value) => useBellStore.getState().setVolume(value[0])}
+                  onValueChange={(value) => setVolume(value[0])}
                 />
               </div>
             </div>
