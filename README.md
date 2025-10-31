@@ -1,6 +1,6 @@
 # SereneBell: A Minimalist Mindfulness Bell
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/DangNguyenTH4/serenebell-a-minimalist-mindfulness-bell)
 
 SereneBell is a beautifully crafted, minimalist web application designed to aid meditation and mindfulness practices. It provides a clean, tranquil, and distraction-free interface for playing a mindfulness bell at user-defined intervals. The core of the application is a highly intuitive timer control panel where users can set a duration, choose from a selection of calming bell sounds, and start their session. The visual design emphasizes peace and focus, utilizing a soft color palette, generous white space, and subtle, fluid animations. The application is a single-page experience, ensuring the user can begin their mindfulness practice with zero friction.
 
@@ -80,7 +80,7 @@ This application is designed for easy deployment on the Cloudflare network.
 
 You can deploy your own version of SereneBell to Cloudflare with a single click.
 
-[cloudflarebutton]
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/DangNguyenTH4/serenebell-a-minimalist-mindfulness-bell)
 
 ### Manual Deployment
 
